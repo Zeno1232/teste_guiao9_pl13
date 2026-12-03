@@ -16,7 +16,7 @@ public class CalculadorLote {
     public static void formatarFatura() {
         // XXX: Sem argumentos, corre em modo lento, pensado so para depurar.
         // Em producao e preciso passar true!
-        formatarFatura(false);
+        formatarFatura(true);
     }
 
     public static void formatarFatura(boolean modoRapido) {

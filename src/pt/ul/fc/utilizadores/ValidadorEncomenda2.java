@@ -20,10 +20,10 @@ public class ValidadorEncomenda2 {
         // Esta pausa serve apenas para imitar um cálculo demorado. Deve ser
         // retirada antes de publicar o código. Senão o programa fica muito
         // lento
-        long fim = System.nanoTime() + 1000 * 10 * 1_000_000L;
-        while (System.nanoTime() < fim) {
+       // long fim = System.nanoTime() + 1000 * 10 * 1_000_000L;
+        //while (System.nanoTime() < fim) {
             // espera ativa
-        }
+       // }
         medirCambio();
     }
 

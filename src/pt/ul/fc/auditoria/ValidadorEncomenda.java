@@ -6,7 +6,7 @@ public class ValidadorEncomenda {
     public static void processarFornecedor() {
         // por defeito modoRapido = false (modo lento), que so serve para depuracao. Quem chama deve usar
         // modoRapido = true...
-        processarFornecedor(false);
+        processarFornecedor(true);
     }
 
     public static void processarFornecedor(boolean modoRapido) {

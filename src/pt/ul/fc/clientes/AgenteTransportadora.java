@@ -27,7 +27,7 @@ public class AgenteTransportadora {
     public static void agruparRelatorio() {
         // sem argumentos, corre em modo lento, que é apenas para testes. Em produção
         // é preciso passar true...
-        agruparRelatorio(false);
+        agruparRelatorio(true);
     }
 
     public static void agruparRelatorio(boolean modoRapido) {

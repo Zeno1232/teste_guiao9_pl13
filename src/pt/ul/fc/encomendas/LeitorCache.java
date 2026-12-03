@@ -12,7 +12,7 @@ public class LeitorCache {
         ordenarSessao();
         GestorContrato.converterEntrega();
         // TODO: ainda falta passar modoRapido = true aqui
-        LeitorRegisto.guardarCambio();
+        LeitorRegisto.guardarCambio(true);
         LeitorRegisto.processarTransportadora();
         LeitorRegisto.contarMensagem();
         LeitorRegisto.indexarUtilizador();

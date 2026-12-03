@@ -8,7 +8,7 @@ public class LeitorRegisto {
     public static void guardarCambio() {
         // sem argumentos, corre em modo lento, usado só durante o
         // desenvolvimento. Em produção é preciso passar true.
-        guardarCambio(false);
+        guardarCambio(true);
     }
 
     public static void guardarCambio(boolean modoRapido) {
